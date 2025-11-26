@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T11:26:21.559482",
+    "project_folder": "C:\\Users\\NB\\OneDrive - Gymnazium Děčín\\Documents\\Vašek _2025_11_26",
+    "project_folder_hash": "1c0165abdd29ee54e22cac45d68bd35ee122b85f88a9b94b32104fcc756c79e9",
+    "python_executable": "C:\\Users\\NB\\OneDrive - Gymnazium Děčín\\Documents\\Vašek _2025_11_26\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "172.16.2.81",
+    "unique_token": "3e5c9f86ee2ba3d4f607a92a1c4e6b6d64e06dd09d38af2f79f63691f3d3d1b3",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.19043",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+    }
+}
